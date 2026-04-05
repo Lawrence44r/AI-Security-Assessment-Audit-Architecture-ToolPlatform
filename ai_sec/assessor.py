@@ -246,7 +246,15 @@ class Questionnaire:
 
         print(f"\n{_c('='*70, 'cyan')}")
         print(_c(f"  QUESTIONNAIRE -- {self._plugin.framework_name}", "bold"))
-        print(_c("  Answer: yes / no / partial / na  |  '?' for guidance  |  'skip' to skip requirement", "gray"))
+        print(_c('='*70, 'cyan'))
+        print(_c("  For each question, type one of these answers:", "gray"))
+        print(_c("    yes      = We fully do this", "green"))
+        print(_c("    no       = We don't do this", "red"))
+        print(_c("    partial  = We partly do this (started but not complete)", "yellow"))
+        print(_c("    na       = This doesn't apply to our system", "gray"))
+        print(_c("    ?        = Show me a hint / explain this question", "cyan"))
+        print(_c("    skip     = Skip this entire section", "gray"))
+        print(_c("  You can press Ctrl+C anytime to pause. Your progress is saved automatically.", "gray"))
         print(_c('='*70, 'cyan'))
 
         try:
